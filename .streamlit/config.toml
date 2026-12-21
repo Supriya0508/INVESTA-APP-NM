@@ -1,0 +1,19 @@
+# INVESTA dark theme: deep navy-violet background with violet / cyan accents, taken from
+# the INVESTA logo. Text uses Streamlit's default font (Source Sans), as in the original app.
+[theme]
+base = "dark"
+primaryColor = "#8B5CF6"
+backgroundColor = "#0A0720"
+secondaryBackgroundColor = "#1A1440"
+textColor = "#ECE9F8"
+linkColor = "#C4B5FD"
+borderColor = "#2E2560"
+baseRadius = "0.75rem"
+chartCategoricalColors = ["#8B5CF6", "#38BDF8", "#C084FC", "#22D3EE", "#6366F1", "#F0ABFC", "#7DD3FC", "#A5B4FC", "#E879F9", "#67E8F9"]
+
+[theme.sidebar]
+backgroundColor = "#0E0A2A"
+secondaryBackgroundColor = "#1B1545"
+textColor = "#ECE9F8"
+primaryColor = "#A78BFA"
+borderColor = "#251E52"
